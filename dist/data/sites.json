@@ -148,5 +148,15 @@
     "status": "待复核",
     "source": "Free NewAPI",
     "sourceDate": "2026-09-19"
+  },
+  {
+    "name": "北洛API",
+    "url": "https://beiluoxi.xyz/",
+    "models": ["GPT", "Claude", "Gemini", "Grok", "DeepSeek"],
+    "quota": "每日签到可领取站内额度，常规 API 调用按模型和分组计费。",
+    "note": "第三方多模型 API 中转站。支持 OpenAI 兼容客户端，签到规则以官网为准。",
+    "status": "待复核",
+    "source": "站方签到页面 https://beiluoxi.xyz/daily-checkin",
+    "sourceDate": "2026-11-30"
   }
 ]
